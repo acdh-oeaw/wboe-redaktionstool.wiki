@@ -38,7 +38,7 @@ Für Optionen und Vorlagen die im Hauptbereich verwendet werden.
 ### options
 Vorlagen für Optionen. Enthält:
 ```
-<?optionsPreset { "id": "nameSimple", options }
+<?optionsPreset { "id": "nameSimple", options }?>
 ```
 
 ### tags
