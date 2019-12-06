@@ -1,0 +1,134 @@
+# parser.xml - 3 - Optionen - 7 - layout
+
+```
+"layout": [ "hidden" ]
+
+"layout": {
+  "frame": "panel"|"panelClosed"|"box"|"line"|"inline"|"justChilds"|"hide",
+  "hideTitle": none|true,
+  "header": none|"string",
+  "headerSize": none|number,
+  "headerTop": none|"string",
+  "headerTopSize": none|number,
+  "before": none|"string",
+  "after": none|"string",
+  "bold": none|true,
+  "italic": none|true,
+  "fontsize": none|number,
+  "ls1pt": none|true,
+  "spaceBefore": none|number,
+  "spaceAfter": none|number,
+  "spaceTopBefore": none|number,
+  "showAttributeBefore" : { ... },
+  "showAttributeAfter" : { ... },
+  "hideWithoutContent": none|true,
+  "noSpaceAfter": none|true,
+  "fxPreview": none|true,
+  "multiple": {
+    "join": none|"string",
+    "header": none|"string",
+    "headersize": none|number,
+    "before": none|"string",
+    "after": none|"string",
+    "spaceBefore": none|number,
+    "spaceAfter": none|number
+  }
+}
+```
+
+## hidden (none)
+Tag nicht anzeigen.
+
+## frame ("panel")
+* "panel" Tag als Panel zum öffnen/schließen anzeigen.
+* "panelClosed" - Tag im geschlossenen Panel anzeigen.
+* "box" Tag als Box anzeigen.
+* "line" Tag als Zeile anzeigen.
+* "inline" Tag als Fließtext anzeigen.
+* "justChilds" Tag zeigt nur Kinder an.
+* "hide" Tag nicht anzeigen.
+
+## hideTitle (none)
+Titel des Tags ausblenden.
+
+## header (none)
+Überschrift über Element anzeigen.
+
+## headerSize (none)
+Größe der Überschrift. (1 bis 6)
+
+## headerTop (none)
+Überschrift über Element anzeigen die auch bei `hideWithoutContent` angezeigt wird.
+
+## headerTopSize (none)
+Größe der Überschrift. (1 bis 6)
+
+## before/after (none)
+Text vor/nach Taginhalt anzeigen
+
+## bold (none)
+Text fett darstellen.
+
+## italic (none)
+Text kursiv darstellen.
+
+## fontsize (none)
+Individuelle Fontgröße in Pixel.
+
+## ls1pt (none)
+Zeichenabstand 1pt.
+
+## spaceBefore/spaceAfter (none)
+Abstand vor/nach dem Tag in Pixel.
+
+## spaceTopBefore (none)
+Abstand über Element in Pixel die auch bei `hideWithoutContent` angezeigt wird.
+
+## showAttributeBefore/showAttributeAfter (none)
+Attribut anzeigen.
+```
+"showAttributeBefore" : {
+  "attribut": {
+    "title": none|"string",
+    "hideTitle": none|true,
+    "class": none|"text"|"box"
+  }
+}
+```
+"attribut" - Name des Attributs.
+### title (none)
+Alternativer Titel für Attribut.
+### hideTitle (none)
+Titel ausblenden.
+### class (none)
+* none - Attribut als Attribut-Blase darstellen.
+* "text" - Attribut als einfachen Text anzeigen.
+* "box" - Attribut in einfacher Box anzeigen.
+
+## hideWithoutContent (none)
+Funktioniert nur bei `previewLayout`.
+Inhalt samt `header` usw. ausblenden wenn kein Inhalt vorhanden ist.
+
+## noSpaceAfter (none)
+Funktioniert nur bei `previewLayout`.
+Leerzeichen nach Tag weglassen.
+
+## fxPreview (none)
+Blendet Formatierungen bei fxFunktionen aus die ein Preview zum rendern verwenden. (z.B. doppeltes `before`)
+
+## multiple (none)
+```
+"multiple": {
+    "join": none|"string",
+    "header": none|"string",
+    "headersize": none|number
+  }
+```
+### join (none)
+Zeichenfolge zwischen Elementen anzeigen.
+
+### header (none)
+Überschrift über Elemente anzeigen.
+
+### headersize (none)
+Größe der Überschrift. (1 bis 6)
