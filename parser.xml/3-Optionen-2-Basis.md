@@ -1,0 +1,58 @@
+# parser.xml - 3 - Optionen - 2 - Basis
+```
+"id": none|"id",
+"title": none|"titel",
+"tagAsTitle": true|false,
+"tag": [ ... ],
+"value": [ ... ],
+"attributes": [ ... ],
+"tagHasChildWithAttribute": { ... },
+"editor": { ... },
+"layout": { ... },
+"previewLayout": { ... }
+```
+
+## id (none)
+Individuelle ID für `<?copy { "fromId": "id" } ?>`. Optional.
+
+## title (none)
+Titel der angezeigt werden soll. Optional.
+
+## tagAsTitle (true)
+Wenn der Tag als Titel verwendet werden soll. Optional.
+
+## tag (none)
+Erweiterte Optionen für den Tag.
+
+## value (none)
+Erweiterte Optionen für den Inhalt des Tags.
+
+## attributes (none)
+Erweiterte Optionen für die Attribute des Tags.
+
+## tagHasChildWithAttribute (none)
+*TBD* - Beschreibung folgt ...
+
+## editor (none)
+Erweiterte Optionen für den Editor.
+
+## layout (none)
+Erweiterte Optionen für das Layout.
+
+## previewLayout (none)
+Erweiterte Optionen, die die `layout`-Optionen, für die Vorschau überschreibt.
+
+-----
+
+#### Beispiel:
+```
+<entry>
+  <?options {
+    "title": "Eintrag",
+    "layout": {
+      "hideTitle": true
+    },
+    "attributes": [{"n": {"type": "edit", "valueType": "num+", "canBeEmpty": {"use": true}}}]
+  } ?>
+</entry>
+```
