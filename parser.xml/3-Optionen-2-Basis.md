@@ -9,7 +9,8 @@
 "tagHasChildWithAttribute": { ... },
 "editor": { ... },
 "layout": { ... },
-"previewLayout": { ... }
+"previewLayout": { ... },
+"xml": [ ... ]
 ```
 
 ## id (none)
@@ -41,6 +42,10 @@ Erweiterte Optionen für das Layout.
 
 ## previewLayout (none)
 Erweiterte Optionen, die die `layout`-Optionen, für die Vorschau überschreibt.
+
+## xml (none)
+Erweiterte Optionen für XML.
+
 
 -----
 
