@@ -23,5 +23,25 @@
     ...
   </objParserPreview>
 </objParser>
-
 ```
+
+## `<objParser>`
+Enthält die zu verarbeitenden Anweisungen.
+
+## `<xmlParserHeader>`
+Enthält den HTML kodierten Kopf für die zu erzeugende XML-Datei
+
+## `<objParserContent>`
+Der Inhalt für den Editor und die XML-Datei
+
+## `<objParserSystem>`
+Weiter Optionen für die Verarbeitung.
+
+## `<options>`
+Hier können Vorlagen für Optionen angegeben werden. Siehe `optionsPreset`
+
+## `<tags>`
+Hier können Vorlagen für Tags angegeben werden.
+
+## `<objParserPreview>`
+Hier wird der Rahmen für die Vorschau definiert.
