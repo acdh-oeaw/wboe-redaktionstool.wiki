@@ -32,7 +32,7 @@
     "after": none|"string",
     "spaceBefore": none|number,
     "spaceAfter": none|number,
-    "enumerateFX": none|true,
+    "enumerateFX": none|true|"gt1",
   }
 }
 ```
@@ -123,7 +123,7 @@ Blendet Formatierungen bei fxFunktionen aus die ein Preview zum rendern verwende
     "join": none|"string",
     "header": none|"string",
     "headersize": none|number,
-    "enumerateFX": none|true,
+    "enumerateFX": none|true|"gt1",
   }
 ```
 ### join (none)
@@ -137,3 +137,4 @@ Größe der Überschrift. (1 bis 6)
 
 ### enumerateFX (none)
 Elemente werden Nummeriert.
+Wenn "gt1" angegeben ist wird nur bei mehr als einem Element die Nummerierung angezeigt.
