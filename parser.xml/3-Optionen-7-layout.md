@@ -31,7 +31,8 @@
     "before": none|"string",
     "after": none|"string",
     "spaceBefore": none|number,
-    "spaceAfter": none|number
+    "spaceAfter": none|number,
+    "enumerateFX": none|true,
   }
 }
 ```
@@ -121,7 +122,8 @@ Blendet Formatierungen bei fxFunktionen aus die ein Preview zum rendern verwende
 "multiple": {
     "join": none|"string",
     "header": none|"string",
-    "headersize": none|number
+    "headersize": none|number,
+    "enumerateFX": none|true,
   }
 ```
 ### join (none)
@@ -132,3 +134,6 @@ Zeichenfolge zwischen Elementen anzeigen.
 
 ### headersize (none)
 Größe der Überschrift. (1 bis 6)
+
+### enumerateFX (none)
+Elemente werden Nummeriert.
