@@ -4,6 +4,7 @@
 "title": none|"titel",
 "tagAsTitle": true|false,
 "tag": [ ... ],
+"oldTags": [ ... ],
 "value": [ ... ],
 "attributes": [ ... ],
 "tagHasChildWithAttribute": { ... },
@@ -24,6 +25,9 @@ Wenn der Tag als Titel verwendet werden soll. Optional.
 
 ## tag (none)
 Erweiterte Optionen für den Tag.
+
+## oldTags (none)
+Liste mit Strings der alten Namen des Tags.
 
 ## value (none)
 Erweiterte Optionen für den Inhalt des Tags.
