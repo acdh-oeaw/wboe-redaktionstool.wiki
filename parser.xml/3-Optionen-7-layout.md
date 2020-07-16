@@ -107,11 +107,11 @@ Titel ausblenden.
 * "box" - Attribut in einfacher Box anzeigen.
 
 ## hideWithoutContent (none)
-Funktioniert nur bei `previewLayout`.
+Funktioniert nur bei `previewLayout`.\
 Inhalt samt `header` usw. ausblenden wenn kein Inhalt vorhanden ist.
 
 ## noSpaceAfter (none)
-Funktioniert nur bei `previewLayout`.
+Funktioniert nur bei `previewLayout`.\
 Leerzeichen nach Tag weglassen.
 
 ## fxPreview (none)
@@ -121,13 +121,20 @@ Blendet Formatierungen bei fxFunktionen aus die ein Preview zum rendern verwende
 ```
 "multiple": {
     "join": none|"string",
+    "lastjoin": none|"string",
     "header": none|"string",
     "headersize": none|number,
     "enumerateFX": none|true|"gt1",
   }
 ```
 ### join (none)
-Zeichenfolge zwischen Elementen anzeigen.
+Zeichenfolge zwischen Elementen anzeigen.\
+z.B.: ", " -> "a, b, c, d"
+
+### lastjoin (none)
+Zeichenfolge zwischen den letzten beiden Elementen anzeigen.\
+Setzt `join` voraus!\
+z.B.: " und " -> "a, b, c und d"
 
 ### header (none)
 Überschrift über Elemente anzeigen.
@@ -136,5 +143,5 @@ Zeichenfolge zwischen Elementen anzeigen.
 Größe der Überschrift. (1 bis 6)
 
 ### enumerateFX (none)
-Elemente werden Nummeriert.
+Elemente werden Nummeriert.\
 Wenn "gt1" angegeben ist wird nur bei mehr als einem Element die Nummerierung angezeigt.
