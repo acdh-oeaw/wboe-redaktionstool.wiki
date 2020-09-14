@@ -92,7 +92,8 @@ Attribut anzeigen.
   "attribut": {
     "title": none|"string",
     "hideTitle": none|true,
-    "class": none|"text"|"box"
+    "class": none|"text"|"box"|"div"|"right",
+    "fx": none|"valWoHt"
   }
 }
 ```
@@ -105,6 +106,10 @@ Titel ausblenden.
 * none - Attribut als Attribut-Blase darstellen.
 * "text" - Attribut als einfachen Text anzeigen.
 * "box" - Attribut in einfacher Box anzeigen.
+* "div" - Attribut in einfacher Box über ganze Zeile anzeigen.
+* "right" - Attribut als einfachen Text rechtsbündig anzeigen. (Für Vorschau)
+### fx(none)
+* valWoHt - Immer Attribut Value ohne Hashtag anzeigen. (Für Vorschau)
 
 ## hideWithoutContent (none)
 Funktioniert nur bei `previewLayout`.\
