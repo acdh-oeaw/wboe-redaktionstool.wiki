@@ -23,6 +23,7 @@
   "showAttributeAfter" : { ... },
   "hideWithoutContent": none|true,
   "noSpaceAfter": none|true,
+  "autospace": none|true,
   "fxPreview": none|true,
   "multiple": {
     "join": none|"string",
@@ -118,6 +119,10 @@ Inhalt samt `header` usw. ausblenden wenn kein Inhalt vorhanden ist.
 ## noSpaceAfter (none)
 Funktioniert nur bei `previewLayout`.\
 Leerzeichen nach Tag weglassen.
+
+## autospace(none)
+Funktioniert nur bei `previewLayout`.\
+Leerzeichen nach Tag weglassen wenn als nächstes Zeichen ein Punkt, Komma, Semikolon oder Doppelpunkt folgt.
 
 ## fxPreview (none)
 Blendet Formatierungen bei fxFunktionen aus die ein Preview zum rendern verwenden. (z.B. doppeltes `before`)
