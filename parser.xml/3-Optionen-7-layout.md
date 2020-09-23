@@ -12,6 +12,7 @@
   "headerTopSize": none|number,
   "before": none|"string",
   "after": none|"string",
+  "beforeIfNotFirst": none|"string",
   "bold": none|true,
   "italic": none|true,
   "fontsize": none|number,
@@ -67,6 +68,9 @@ Größe der Überschrift. (1 bis 6)
 
 ## before/after (none)
 Text vor/nach Taginhalt anzeigen
+
+## beforeIfNotFirst (none)
+Text vor Taginhalt anzeigen wenn nicht Erster.
 
 ## bold (none)
 Text fett darstellen.
