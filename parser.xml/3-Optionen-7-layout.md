@@ -12,6 +12,8 @@
   "headerTopSize": none|number,
   "before": none|"string",
   "after": none|"string",
+  "beforeIf": { ... },
+  "afterIf": { ... },
   "beforeIfNotFirst": none|"string",
   "newlineIfNotFirst": none|true,
   "bold": none|true,
@@ -33,6 +35,8 @@
     "headersize": none|number,
     "before": none|"string",
     "after": none|"string",
+    "beforeIf": { ... },
+    "afterIf": { ... },
     "spaceBefore": none|number,
     "spaceAfter": none|number,
     "enumerateFX": none|true|"gt1",
@@ -69,6 +73,23 @@ Größe der Überschrift. (1 bis 6)
 
 ## before/after (none)
 Text vor/nach Taginhalt anzeigen
+
+## "beforeIf": { ... }
+Text vor Taginhalt anzeigen wenn vorheriger Tag bestimmte ID hat.
+```
+"beforeIf": {
+  "id": "string",
+  "value": none|"string"
+}
+```
+## "afterIf": { ... }
+Text nach Taginhalt anzeigen wenn folgender Tag bestimmte ID hat.
+```
+"afterIf": {
+  "id": "string",
+  "value": none|"string"
+}
+```
 
 ## beforeIfNotFirst (none)
 Text vor Taginhalt anzeigen wenn nicht Erster.
