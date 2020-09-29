@@ -74,7 +74,7 @@ Größe der Überschrift. (1 bis 6)
 ## before/after (none)
 Text vor/nach Taginhalt anzeigen
 
-## "beforeIf": { ... }
+## beforeIf (none)
 Text vor Taginhalt anzeigen wenn vorheriger Tag bestimmte ID hat.
 ```
 "beforeIf": {
@@ -82,7 +82,7 @@ Text vor Taginhalt anzeigen wenn vorheriger Tag bestimmte ID hat.
   "value": none|"string"
 }
 ```
-## "afterIf": { ... }
+## afterIf (none)
 Text nach Taginhalt anzeigen wenn folgender Tag bestimmte ID hat.
 ```
 "afterIf": {
