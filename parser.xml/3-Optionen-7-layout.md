@@ -13,6 +13,7 @@
   "before": none|"string",
   "after": none|"string",
   "beforeIfNotFirst": none|"string",
+  "newlineIfNotFirst": none|true,
   "bold": none|true,
   "italic": none|true,
   "fontsize": none|number,
@@ -71,6 +72,9 @@ Text vor/nach Taginhalt anzeigen
 
 ## beforeIfNotFirst (none)
 Text vor Taginhalt anzeigen wenn nicht Erster.
+
+## newlineIfNotFirst (none)
+Neue Zeile vor Tag wenn nicht Erster.
 
 ## bold (none)
 Text fett darstellen.
