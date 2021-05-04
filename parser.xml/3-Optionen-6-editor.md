@@ -4,6 +4,7 @@
 "editor": {
   "addTitle": none|"string",
   "noAddButton": false|true,
+  "addButtonSort": none|"number",
   "onlyLastElementHasAddButton": false|true,
   "parentInContext": false|true,
   "draggAble": false|true,
@@ -19,6 +20,9 @@ Titel des Hinzufügen-Knopfs.
 
 ## noAddButton (none)
 Der Hinzufügen-Knopf wird nicht angezeigt.
+
+## addButtonSort (none)
+Um die Hinzufügen-Knöpfe zu sortieren.
 
 ## onlyLastElementHasAddButton (none)
 Der Hinzufügen-Knopf wird nur beim letzten Element angezeigt.
