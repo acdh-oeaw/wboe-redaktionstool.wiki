@@ -28,6 +28,8 @@
   "hideWithoutContent": none|true,
   "noSpaceAfter": none|true,
   "autospace": none|true,
+  "prevAutospace": none|true,
+  "noSpaceAfterHyphen": none|true,
   "fxPreview": none|true,
   "multiple": {
     "join": none|"string",
