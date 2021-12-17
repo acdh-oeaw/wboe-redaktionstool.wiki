@@ -153,6 +153,14 @@ Leerzeichen nach Tag weglassen.
 Funktioniert nur bei `previewLayout`.\
 Leerzeichen nach Tag weglassen wenn als nächstes Zeichen ein Punkt, Komma, Semikolon oder Doppelpunkt folgt.
 
+## prevAutospace (none)
+Funktioniert nur bei `previewLayout`.\
+Leerzeichen vor Tag weglassen wenn vorher ein Bindestrich oder eine Klammer auf kommt.
+
+## noSpaceAfterHyphen (none)
+Funktioniert nur bei `previewLayout`.\
+Leerzeichen nach Tag weglassen wenn der Text des Tags mit einem Bindestrich endet.
+
 ## fxPreview (none)
 Blendet Formatierungen bei fxFunktionen aus die ein Preview zum rendern verwenden. (z.B. doppeltes `before`)
 
