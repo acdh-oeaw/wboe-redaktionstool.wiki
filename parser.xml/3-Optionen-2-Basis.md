@@ -15,7 +15,7 @@
 ```
 
 ## id (none)
-Individuelle, Parser Interne, ID für z.B. `<?copy { "fromId": "id" } ?>`. Optional.
+Individuelle Parser Interne ID für z.B. `<?copy { "fromId": "id" } ?>`. Optional.
 
 ## title (none)
 Titel der angezeigt werden soll. Optional.
