@@ -1,6 +1,6 @@
 # WBÖ Redaktionstool
 
-Aktuelle Version: v0.8.1
+Aktuelle Version: v0.8.2
 
 **Downloads:**
 * Windows v0.8.2: https://dioecloud.trans.univie.ac.at/index.php/s/GnAzSsHtj5sqyJF
