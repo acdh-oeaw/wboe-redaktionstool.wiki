@@ -3,7 +3,7 @@
 Aktuelle Version: v0.8.2
 
 **Downloads:**
-* Windows v0.8.2: https://dioecloud.trans.univie.ac.at/index.php/s/3ErnSHxn5LYYctg
+* Windows v0.8.2: https://dioecloud.trans.univie.ac.at/index.php/s/95TTqg3KA8DXypc
 
 **Alte Versionen**
 * Windows v0.8.1: https://dioecloud.trans.univie.ac.at/index.php/s/9a7KtJP3WPdnow5
