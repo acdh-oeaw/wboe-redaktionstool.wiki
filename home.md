@@ -1,11 +1,12 @@
 # WBÖ Redaktionstool
 
-Aktuelle Version: v0.8.2
+Aktuelle Version: v0.8.3
 
 **Downloads:**
-* Windows v0.8.2: https://dioecloud.trans.univie.ac.at/index.php/s/95TTqg3KA8DXypc
+* Windows v0.8.3: https://dioecloud.trans.univie.ac.at/index.php/s/Dtx8gSzgaLFLXDr
 
 **Alte Versionen**
+* Windows v0.8.2: https://dioecloud.trans.univie.ac.at/index.php/s/95TTqg3KA8DXypc
 * Windows v0.8.1: https://dioecloud.trans.univie.ac.at/index.php/s/9a7KtJP3WPdnow5
 * Windows v0.8.0: https://dioecloud.trans.univie.ac.at/index.php/s/4Zjqer3xQ2GBX2f
 * Windows v0.7.4: https://dioecloud.trans.univie.ac.at/index.php/s/7TFfAgsHWR7oNfL
