@@ -2,7 +2,7 @@
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
-<objParser type="lioe" version="0.7.0">
+<objParser type="lioe" version="0.9.1" subversions="Vollartikel,Grundlagenartikeln">
   <xmlParserHeader>
     ...
   </xmlParserHeader>
@@ -25,7 +25,9 @@
 
 ## objParser
 Rahmen für die zu verarbeitende Vorlage.
-`type` enthält die Bezeichnung und `version` die Version des Parsers.
+`type` enthält die Bezeichnung,\n
+`version` die Version des Parsers und\n
+`subversion` die verfügbaren Subversionen für Importweichen.
 
 ## xmlParserHeader
 Oben einzufügende Daten. Für `<` `&lt;` und für `>` `&gt;` verwenden.
