@@ -25,8 +25,8 @@
 
 ## objParser
 Rahmen für die zu verarbeitende Vorlage.
-`type` enthält die Bezeichnung,\n
-`version` die Version des Parsers und\n
+`type` enthält die Bezeichnung,\
+`version` die Version des Parsers und\
 `subversion` die verfügbaren Subversionen für Importweichen.
 
 ## xmlParserHeader
