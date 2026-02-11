@@ -11,7 +11,11 @@ Setzt die Einstellungen als Preset.\
 `id` muss gesetzt sein!
 
 ## `<?import "datei" ?>`
-Datei an dieser Stelle importeieren.\
+Datei an dieser Stelle importieren.\
+`datei` muss eine XML-Datei sein!
+
+## <?import subversion="subversion" "datei" ?>
+Datei an dieser Stelle importieren wenn die aktuelle Subversion ausgewählt ist.\
 `datei` muss eine XML-Datei sein!
 
 ## `<?copy { "fromId": "id", "options": { optionen } } ?>`
